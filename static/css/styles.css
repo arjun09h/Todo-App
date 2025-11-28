@@ -1,0 +1,69 @@
+body{
+    background-color:blueviolet;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+h1,h2{
+    text-align: center;
+    color:rgb(10, 230, 223);
+}
+.input-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#input-todo{
+    width: 250px;
+    height: 30px;
+    font-size: 1.25rem;
+}
+#add-button{
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: lightgreen;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.todo-container{
+    width: 80vw;
+    margin:auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.todo{
+    background-color: rgb(171, 97, 240);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 1.25rem;
+    min-height: 50px;
+
+}
+.action {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.action > form {
+    display: inline-block;
+    margin: 0;
+}
+.action > form > button {
+    color: black;
+    background-color: rgb(240, 58, 58);
+    font-size: 1.25rem;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    padding: 10px 12px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.select{
+    transform: scale(1.6);
+}
